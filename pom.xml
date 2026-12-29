@@ -16,7 +16,7 @@
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
         <assertj.version>3.27.7</assertj.version>
         <mockito.version>5.25.0</mockito.version>
-        <mockrunner.version>2.0.7</mockrunner.version>
+        <mockrunner.version>3.0.0</mockrunner.version>
         <pax.jdbc.version>1.5.7</pax.jdbc.version>
         <derby.version>10.14.2.0</derby.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
